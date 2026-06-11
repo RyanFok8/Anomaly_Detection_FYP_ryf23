@@ -1,0 +1,5 @@
+output/
+pipeline/__pycache__/
+.DS_Store
+*.csv
+*.xlsx
