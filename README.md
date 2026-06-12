@@ -1,4 +1,4 @@
-# Anomaly Detection in Water Distribution Networks — FYP
+# Anomaly Detection in Gas Distribution Networks — FYP
 
 Causal graph-based anomaly detection pipeline for pressure sensor time-series data.
 
